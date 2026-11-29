@@ -1,6 +1,30 @@
+# Entornos virtuales locales. Cada persona crea el suyo.
 venv/
-venv-reyes/
-*.pyc
+venv-*/
+.venv/
+env/
+ENV/
+
+# Archivos compilados de Python. Se regeneran al ejecutar.
 __pycache__/
-db.sqlite3
+*.py[cod]
+*$py.class
+
+# Base de datos local. Contiene usuarios y contraseñas de este equipo.
+*.sqlite3
+*.sqlite3-journal
+
+# Secretos de este equipo. .env.example sí se comparte: indica qué variables hacen falta.
 .env
+.env.*
+!.env.example
+
+# Configuración del editor en esta computadora.
+.vscode/
+.idea/
+
+# Archivos que Django genera en local y no hacen falta para clonar el proyecto.
+media/
+staticfiles/
+*.log
+local_settings.py

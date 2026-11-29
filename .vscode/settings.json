@@ -1,6 +1,0 @@
-{
-  "python.defaultInterpreterPath": "${workspaceFolder}/venv-reyes/Scripts/python.exe",
-  "python.analysis.extraPaths": [
-    "${workspaceFolder}/venv-reyes/Lib/site-packages"
-  ]
-}
