@@ -1,5 +1,6 @@
 # Entornos virtuales locales. Cada persona crea el suyo.
 venv/
+venv-reyes/
 venv-*/
 .venv/
 env/
@@ -11,8 +12,10 @@ __pycache__/
 *$py.class
 
 # Base de datos local. Contiene usuarios y contraseñas de este equipo.
+db.sqlite3
 *.sqlite3
 *.sqlite3-journal
+respaldo*.json
 
 # Secretos de este equipo. .env.example sí se comparte: indica qué variables hacen falta.
 .env
